@@ -1,0 +1,2 @@
+# Arduino-Interactive-Multi-Sensor-System-Serial-Controlled-RGB-Sound-and-Light-Monitoring
+This project implements a multi-functional embedded system using an Arduino. It features a Serial Command Interface that allows users to interact with hardware components in real-time. The system manages visual feedback (RGB LED), auditory alerts (Buzzer), orientation tracking (Tilt Switch), and environmental light sensing (Photoresistor).
